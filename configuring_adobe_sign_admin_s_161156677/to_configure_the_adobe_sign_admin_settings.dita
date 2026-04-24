@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_configure_the_adobe_sign_admin_settings_338714">
+  <title>To configure the Adobe Sign Admin Settings</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 29, 2021"/>
+      <revised modified="Oct 29, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>Before you begin to create agreement templates, it is essential to configure the <b>Adobe Sign Admin Settings. </b></p>
+    </context>
+    <steps>
+      <step>
+        <cmd>From the App Launcher, find and open the Conga CLM app. You can perform the same action in Conga CPQ app as well.</cmd>
+      </step>
+      <step>
+        <cmd>Click the   tab .</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>In the Account Setting section, click Launch Setup Wizard .</cmd>
+      </step>
+      <step>
+        <cmd>If you need to create a new Adobe account, click   and follow the instruction on the page.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click Next .</cmd>
+      </step>
+      <step>
+        <cmd>Under Step 2, choose whether or not to Enable or Disable the Adobe Sign Automatic Status Updates.</cmd>
+      </step>
+      <step>
+        <cmd>Click</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>You will see that your setup is complete.</cmd>
+      </step>
+      <step>
+        <cmd>Click Done .</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

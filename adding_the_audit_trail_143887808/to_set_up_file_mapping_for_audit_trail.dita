@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_set_up_file_mapping_for_audit_trail_6c71f3">
+  <title>To set up file mapping for audit trail</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>From the App Launcher, find and open the Conga CLM app. You can perform the same action in Conga CPQ app as well.</cmd>
+      </step>
+      <step>
+        <cmd>Click the  tab  .</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click  .</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter the  .</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Select   check box.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Under the   section, click  .</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click   link and select   from the picklist menu.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click  .</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Under the File Mapping section, click  .</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>From   picklist menu, select  .</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click  .</cmd>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>For more information on sending a document for eSignature, refer <i>Sending for eSignature </i>topic in <i>Adobe Sign Services on Salesforce User Guide</i>.</p>
+    </result>
+  </taskbody>
+</task>

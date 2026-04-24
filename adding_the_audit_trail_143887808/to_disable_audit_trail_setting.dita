@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_disable_audit_trail_setting_7fab00">
+  <title>To disable audit trail setting</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>Audit Trail is a separate document that Adobe provides when generating the final signed document. Once the agreement is signed, a signed copy of the PDF is stored within our application. Conga Connector grabs the last generated document from Adobe. If the custom setting for the audit trail is enabled, then either the audit trail document will be generated last, or the final signed document will be generated last. In either case, only the last document is grabbed. </p>
+      <p>To add the audit trail document, you must</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Disable Audit Trail setting</cmd>
+      </step>
+      <step>
+        <cmd>Set up File Mapping for audit trail</cmd>
+      </step>
+      <step>
+        <cmd>Send for Signature</cmd>
+      </step>
+      <step>
+        <cmd>Go to .</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click   for  .</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Deselect   checkbox.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click  .</cmd>
+        <info/>
+      </step>
+    </steps>
+  </taskbody>
+</task>

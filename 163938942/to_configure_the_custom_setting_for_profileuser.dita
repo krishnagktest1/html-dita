@@ -1,0 +1,41 @@
+<task id="to_configure_the_custom_setting_for_profileuser_7001bf">
+  <title>To configure the Custom Setting for Profile/User</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 18, 2021"/>
+      <revised modified="Oct 18, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to   and click Manage next to Conga-Adobe Settings.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Under the related list section, click  .</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Set the   field to Profile and select your desired profile, or User and select the desired User.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Select the   to disallow your desired User/profile from copying the Agreement record to the Opportunity.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click  .</cmd>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>
+        <ph>
+          <image href="attachments/163938942/163938938.png"><alt></alt></image>
+        </ph>
+      </p>
+    </result>
+  </taskbody>
+</task>

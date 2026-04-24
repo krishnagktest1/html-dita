@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="faqs_581967">
+  <title>FAQs</title>
+  <shortdesc>This section contains frequently asked questions. It also provides the solution to frequently occurring errors.</shortdesc>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>This section contains frequently asked questions. It also provides the solution to frequently occurring errors. </p>
+    <p>You can set up a user from the <b>Adobe Sign Admin</b><b> Settings</b> tab.</p>
+    <p>For more information on setting up a user, refer to <xref href="configuring_adobe_sign_admin_settings_vdecember_21_161156677.dita">Configuring Adobe Sign Admin Settings</xref>.</p>
+    <p>You can merge data from Salesforce into your Document Cloud agreements using Merge Mappings.</p>
+    <p>For more information on Merge Mappings, refer to <xref href="configuring_mappings_143887809.dita">Configuring Mappings</xref>.</p>
+    <p>You can push data from signed Document Cloud agreements back to Salesforce using Data Mappings.</p>
+    <p>For more information on Data Mappings, refer to <xref href="configuring_mappings_143887809.dita">Configuring Mappings</xref>. </p>
+    <p>You can add multiple signers in the document. The order of the signers can also be specified.</p>
+    <p>To add multiple signers,</p>
+    <ol>
+      <li>Click the   tab.</li>
+      <li>Select the agreement that you want to send for signature.</li>
+      <li>Click  . Ensure that you have attached at least one file in Notes &amp; Attachments section.</li>
+      <li>Select the attachment and template.</li>
+      <li>Click  .</li>
+      <li>On the Document Cloud Actions page, click   and add as many recipients that you want.</li>
+      <li>Provide requisite information for other fields.</li>
+      <li>To send the agreement for signature, click  . -or- To save the agreement, click  .</li>
+    </ol>
+    <p>To check the status of the document that is send for signature, you must have configured the eSignature related list.</p>
+    <p>To check the status of the document,</p>
+    <ol>
+      <li>Click the   tab.</li>
+      <li>Select the agreement that you want to view the agreement status for.</li>
+      <li>Scroll down to   related list.</li>
+      <li>You can view the status of the agreement under   column.</li>
+    </ol>
+  </conbody>
+</concept>

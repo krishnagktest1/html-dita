@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_create_system_properties_record_f283b8">
+  <title>To create system properties record</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>You must create the System Properties record under the <ph>Apttus-</ph>Adobe eSignature Properties custom setting with the API Name <b><ph>ApttusAdobeESignatureProperties__c</ph>.</b> </p>
+      <p>You need to configure the <ph>Apttus-Adobe eSignature Properties </ph>custom setting with <ph>Apttus_Echosign namespace when sending an agreement for eSignature. </ph></p>
+      <p>
+        <ph>You need to configure the <ph>Apttus-Adobe eSignature Properties </ph>custom setting with Apttus_QPESign namespace when sending a quote or proposal for eSignature.</ph>
+      </p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Go to   and click   for Apttus-Adobe eSignature Properties.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click  .</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter the   as System Properties.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Select the   checkbox if you want to force your users to select Attachment(s) and a Template when available while sending a document for eSignature.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click  .</cmd>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>The following managed properties are used throughout this document.</p>
+    </result>
+  </taskbody>
+</task>

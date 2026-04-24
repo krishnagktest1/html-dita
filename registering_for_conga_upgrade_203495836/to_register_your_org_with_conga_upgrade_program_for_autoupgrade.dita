@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_register_your_org_with_conga_upgrade_program_for_autoupgrade_4c2efe">
+  <title>To register your org with Conga Upgrade Program for auto-upgrade</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Jan 03, 2023"/>
+      <revised modified="Jan 03, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>You can register your org for Conga Upgrade Program to auto-upgrade Conga managed packages. Conga Upgrade Program supports upgrading from the Spring '18 release or later to the latest major release (<i>n</i>) or previous two major releases (<i>n – </i>1 or <i>n </i>– 2). </p>
+      <p>This section provides a high-level flow of the org registration process and early feedback programs. Refer to <i>Conga Upgrade Program documentation</i> for a comprehensive overview of features.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Launch the  .</cmd>
+        <info>
+          <xref href="https://pushupgrades.congacloud.com" scope="external" format="html">Conga Upgrade Program's registration page</xref>
+        </info>
+      </step>
+      <step>
+        <cmd>Select your Salesforce org type ( or  ). The Salesforce login page is displayed.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter your credentials and click  . You are redirected to the connected app called , which prompts you to allow access to the org information.</cmd>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click  . The org registration form is displayed.</cmd>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click Set Package Access Control to set the accessibility for Conga packages to be upgraded with Conga Upgrade Program.</cmd>
+      </step>
+      <step>
+        <cmd>Click Submit . The Early Feedback pop-up is displayed. In addition, Conga sends an email notification to the system administrator on successful registration with a list of packages (including dependent packages, if any) handled in the upgrade process.</cmd>
+        <info>
+          <note type="note">
+            <note type="note">
+              <p>The early feedback program executes a test suite to check if the customizations in your org are compatible with the upgrade. For more information, see the <ph><xref href="https://documentation.conga.com/push-upgrade/summer-21/conga-automation-early-feedback-program-152572477.html" scope="external" format="html">Conga Automation Early Feedback program.</xref></ph></p>
+            </note>
+          </note>
+        </info>
+      </step>
+      <step>
+        <cmd>Click  .</cmd>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>A   pop-up is displayed.</cmd>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Enter your Email ID and Organization Name. You can enter multiple email ids.</cmd>
+      </step>
+      <step>
+        <cmd>Click . Conga sends a welcome email to the email ids entered in the previous step with a list of tests performed in the early feedback program.</cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click . A</cmd>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click the checkbox next to the Job ID and c to</cmd>
+        <info/>
+        <info/>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>
+        <ph>For the latest information on Conga Upgrade Program, see <xref href="https://documentation.conga.com/push-upgrade/2022.4.0/conga-upgrade-program-193698855.html" scope="external" format="html">Conga Upgrade Program documentation</xref>.</ph>
+      </p>
+    </result>
+  </taskbody>
+</task>

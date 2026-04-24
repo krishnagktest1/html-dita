@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="to_add_ip_ranges_69de9e">
+  <title>To add IP ranges</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 29, 2021"/>
+      <revised modified="Oct 29, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <ol>
+      <li>Go to</li>
+      <li>Click   Enter the IP address in the Start and End IP address fields.  .</li>
+      <li>Enter the IP range and click  .</li>
+    </ol>
+  </conbody>
+</concept>

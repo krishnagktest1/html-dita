@@ -1,0 +1,47 @@
+<task id="to_configure_the_admin_setting_4a19a0">
+  <title>To configure the Admin Setting</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 18, 2021"/>
+      <revised modified="Oct 18, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>Adobe Sign Services will, by default, copy the Opportunity name to the Adobe Sign Agreement document when created. If you do not want the Opportunity to be copied to the Agreement, you can create an Admin Property to prevent this or you can configure the Conga-Adobe Custom Settings. </p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Go to  .</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>In the  field, input APTS_DoNotCopyOpportunityToAdobeAgreement.</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Set the   to "true".</cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Click  .</cmd>
+        <info/>
+      </step>
+    </steps>
+    <result>
+      <p>
+        <ph>
+          <image href="attachments/163938942/163940374.png"><alt></alt></image>
+        </ph>
+      </p>
+    </result>
+    <result>
+      <p>Conga-Adobe Custom Settings contains a <b>Don't Copy Opportunity</b> flag that allows you to prevent the Opportunity field from being copied to the Adobe Agreement object. This can be set as a default for the organization, or for individual Profile and User levels. </p>
+    </result>
+  </taskbody>
+</task>
